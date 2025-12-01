@@ -4,7 +4,7 @@
 
 # installation  
 
-## Installation debian 12 + pilote NVDIA (pc de test)
+## Installation debian 12 + pilote NVIDIA (pc de test)
 
 1. Crée un media d'installation debian 12
 2. Installation simple sans caractéristique spécial 
@@ -93,7 +93,7 @@ docker ps
 ``` url 
 https://anaconda.org/anaconda/conda
 ``` 
-![site web anaconda](conda.png)
+![site web anaconda](assets/conda.png)
 
 2. démarer l'application **AnaConda Prompt**
 3. crée un environnement virtuel python dans anaconda Prompt (pendant la création de l'environnement il nous demande si on veux proceed on met y )
