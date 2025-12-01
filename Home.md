@@ -2,6 +2,12 @@
 
 --- 
 
+## Introduction
+
+---
+Ce projet est une application de détection de tracking et de reconnaissance de personne multi-caméra avec IA permettant d'afficher 
+le nombre de personnes qui vont devant la caméra et qui enregistre les heures de passage devant la caméra.
+
 # installation  
 
 ## Installation debian 12 + pilote NVIDIA (pc de test)
