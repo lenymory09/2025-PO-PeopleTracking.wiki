@@ -99,7 +99,7 @@ docker ps
 ``` url 
 https://anaconda.org/anaconda/conda
 ``` 
-![site web anaconda](assets/conda.png)
+<img width="1907" height="946" alt="conda" src="https://github.com/user-attachments/assets/d0bb0259-53b5-421a-a2d9-d295c0a9cfb5" />
 
 2. démarer l'application **AnaConda Prompt**
 3. crée un environnement virtuel python dans anaconda Prompt (pendant la création de l'environnement il nous demande si on veux proceed on met y )
