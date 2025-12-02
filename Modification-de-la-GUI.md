@@ -4,7 +4,7 @@ L'exécutable se trouve dans l'environnement Conda qui à été créé.
 
 Dans Windows : `"C:\Users\admin\anaconda3\envs\people_tracking\Lib\site-packages\PySide6\designer.exe"`
 
-Dans Linux : `/home/admin/miniconda3/envs/people_tracking/Lib/site-packages/PySide6/designer`
+Dans Linux : `/home/admin/anaconda3/envs/people_tracking/Lib/site-packages/PySide6/designer`
 Et ensuite il sera possible de modifier l'UI.
 
 Une fois les modifications faites pour appliquer les changements
