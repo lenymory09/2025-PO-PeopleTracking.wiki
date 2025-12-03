@@ -5,6 +5,7 @@
 Pour changer le modèle de détéction, vous devez dans le fichier /Desktop/2025-PO-PeopleTracking/config.yaml et il vous suffit de changer les lignes Yolo par un modèle Yolo qui est dans le dossier Desktop/2025-PO-PeopleTracking/models 
 
 #### 2. Changer l'interface de la GUI (/gui)
+https://github.com/lenymory09/2025-PO-PeopleTracking/wiki/Modification-de-la-GUI#modifications-de-la-gui
 
 #### 3. Changer La couleurs des boxs de detection (/reid/reid.py)
 
