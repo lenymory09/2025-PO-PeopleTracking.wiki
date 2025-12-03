@@ -349,7 +349,7 @@ Basé sur :
 - Joly Mathys
 - Mory Leny
 
-### cordinateur 
+### coordinatrice 
 
 - Fallet Myriam
 
