@@ -164,7 +164,8 @@ video:
 ```bash
 python main.py
 ```
-
+## Installation caméra réseau 
+CAM-RESEAU/Doc-camera-reseau.md
 ## Fonctionnement
 ## Fonctionnement
 1. Lecture de l'image de la caméra.
