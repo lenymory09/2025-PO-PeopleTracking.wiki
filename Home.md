@@ -9,8 +9,8 @@ Ce projet est une application de détection de tracking et de reconnaissance de 
 le nombre de personnes qui vont devant la caméra et qui enregistre les heures de passage devant la caméra.
 
 # installation  
-
-## Installation debian 12 + pilote NVIDIA (pc de test)
+⚠️**Recommandé de passé ces étapes sur le mac**⚠️
+## Installation debian 12 + pilote NVIDIA (pc de test) 
 
 1. Crée un media d'installation debian 12
 2. Installation simple sans caractéristique spécial 
